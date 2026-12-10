@@ -17,13 +17,6 @@
     <licenses>
         <license/>
     </licenses>
-    <developers>
-        <developer>
-            <name>Alaa RAMI</name>
-            <email>Alaa.RAMI@esprit.tn</email>
-            <organization>ESPRIT</organization>
-        </developer>
-    </developers>
     <scm>
         <connection/>
         <developerConnection/>
@@ -33,8 +26,8 @@
     <properties>
         <java.version>17</java.version>
         <sonar.host.url>http://localhost:9000</sonar.host.url>
-        <sonar.login>PASTE_YOUR_SONAR_TOKEN_HERE</sonar.login>
-        <sonar.projectKey>PASTE_YOUR_PROJECT_KEY_HERE</sonar.projectKey>
+        <sonar.login>squ_3162b8d9d44cd673ebb64a6e9355dcc7113b986f</sonar.login>
+        <sonar.projectKey>my-spring-project</sonar.projectKey>
     </properties>
     <dependencies>
         <dependency>
